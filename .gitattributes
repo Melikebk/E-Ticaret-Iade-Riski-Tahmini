@@ -1,0 +1,5 @@
+* text=auto
+*.bat text eol=crlf
+*.gz binary
+*.html linguist-generated
+*.ipynb linguist-documentation

@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+matplotlib>=3.8
+mlxtend>=0.23
+openpyxl>=3.1
+streamlit>=1.35
+jupyter>=1.0
